@@ -78,14 +78,14 @@
   <body class="bg-paper font-outfit text-ink antialiased">
     <a class="skip" href="#main">Skip to content</a>
 
-    <header id="site-nav" class="nav fixed inset-x-0 top-0 z-40 print:hidden">
-      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
-        <a href="#top" class="flex items-center py-2" aria-label="thinking.tools — home">
+    <header id="site-nav" class="nav sticky top-0 z-40 print:hidden">
+      <div class="shell flex h-16 items-center justify-between gap-4">
+        <a href="#top" class="flex min-h-11 items-center" aria-label="thinking.tools — home">
           <img
             src="./src/assets/images/logo1.svg"
             width="926"
             height="202"
-            class="logo h-7 w-auto sm:h-8"
+            class="h-7 w-auto sm:h-8"
             alt="thinking.tools"
           />
         </a>
@@ -99,13 +99,13 @@
         <button
           id="menu-btn"
           type="button"
-          class="menu-btn md:hidden"
+          class="menu-btn -mr-2 md:hidden"
           aria-expanded="false"
           aria-controls="mobile-menu"
           aria-label="Open menu"
         >
           <svg
-            class="size-6"
+            class="size-5"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
@@ -119,370 +119,333 @@
       </div>
 
       <nav id="mobile-menu" aria-label="Mobile navigation" class="mobile-menu md:hidden">
-        <a href="#project">Projects</a>
-        <a href="#careers">Careers</a>
-        <a href="#contact">Contact</a>
+        <div class="shell flex flex-col divide-y divide-line py-1">
+          <a href="#project">Projects</a>
+          <a href="#careers">Careers</a>
+          <a href="#contact">Contact</a>
+        </div>
       </nav>
     </header>
 
+    <div id="menu-backdrop" class="menu-backdrop md:hidden" aria-hidden="true"></div>
+
     <main id="main">
-      <!-- Hero: one idea — open systems, said quietly. -->
-      <section id="top" class="relative mx-auto max-w-6xl px-5 pb-16 pt-32 sm:px-8 sm:pt-40 lg:pb-24 lg:pt-48">
-        <h1
-          id="hero-h1"
-          class="font-display text-[clamp(2.05rem,7.6vw,4.9rem)] font-medium leading-[1.05] tracking-[-0.01em]"
-        >
-          <span class="h1-line" data-hero style="--d: 1">Building systems that respect</span>
-          <span class="h1-line" data-hero style="--d: 2"
-            >your
-            <span class="whitespace-nowrap"
-              ><span class="ul ul-blue" data-text="privacy" style="--ud: 0.85s">privacy</span>,</span
-            >
-            <span class="whitespace-nowrap"
-              ><span class="ul ul-violet" data-text="sovereignty" style="--ud: 1.05s">sovereignty</span>,</span
-            ></span
+      <!-- Intro -->
+      <section id="top" class="shell pb-12 pt-12 sm:pb-16 sm:pt-20 lg:pb-20 lg:pt-24">
+        <h1 class="max-w-4xl font-display text-[clamp(2.25rem,6.6vw,4.5rem)] font-medium leading-[1.06] tracking-[-0.015em]">
+          <span class="h1-line">Building systems that respect</span>
+          <span class="h1-line"
+            >your <span class="whitespace-nowrap"><span class="ul ul-blue">privacy</span>,</span>
+            <span class="whitespace-nowrap"><span class="ul ul-violet">sovereignty</span>,</span></span
           >
-          <span class="h1-line" data-hero style="--d: 3"
-            >and
-            <span class="whitespace-nowrap"
-              ><em class="font-normal"
-                ><span class="ul ul-amber" data-text="right to tinker" style="--ud: 1.25s">right to tinker</span></em
-              >.</span
-            ></span
+          <span class="h1-line"
+            >and <span class="whitespace-nowrap"><em class="font-normal"><span class="ul ul-amber">right to tinker</span></em>.</span></span
           >
         </h1>
-        <p
-          id="hero-p"
-          class="mt-7 max-w-[34rem] text-[1.0625rem] leading-relaxed text-balance text-ink-2 sm:text-lg"
-          data-hero
-          style="--d: 4"
-        >
+        <p class="mt-6 max-w-xl text-base leading-relaxed text-ink-2 sm:text-lg">
           Open-source tools and infrastructure. Based in Europe.
         </p>
-        <div class="mt-9 flex flex-wrap gap-3" data-hero style="--d: 5">
-          <a class="btn btn-ink flex-auto sm:flex-none" href="#project">Explore projects</a>
-          <a class="btn btn-line flex-auto sm:flex-none" href="#careers">Our principles</a>
+        <div class="mt-8">
+          <a class="btn btn-ink w-full min-[380px]:w-auto" href="#project">Explore projects</a>
         </div>
       </section>
 
       <!-- Projects -->
-      <section id="project" class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 lg:pb-28">
-        <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4" data-reveal>
-          <div>
-            <p class="eyebrow">Projects</p>
-            <h2 class="mt-3 font-display text-[clamp(2rem,5.5vw,3.25rem)] font-medium leading-[1.05]">
-              What we're building.
-            </h2>
+      <section id="project">
+        <div class="shell py-12 sm:py-16 lg:py-20">
+          <div class="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2">
+            <h2 class="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-medium leading-tight">Projects</h2>
+            <a
+              href="https://code.nolog.cz/thinking.tools"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+            >
+              All repositories
+              <svg
+                class="size-4 shrink-0"
+                viewBox="0 0 16 16"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+              </svg>
+            </a>
           </div>
+
+          <!-- Featured: unimo (styled in unimo.app's system-ui + aura + peeking devices) -->
           <a
-            href="https://code.nolog.cz/thinking.tools"
+            href="https://unimo.app"
             target="_blank"
             rel="noopener noreferrer"
-            class="arrow-link pb-1.5"
+            class="unimo-card group relative mt-6 block overflow-hidden lg:mt-8"
           >
-            All repositories
-            <svg
-              class="arr size-4"
-              viewBox="0 0 16 16"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="1.6"
-              aria-hidden="true"
-            >
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
-            </svg>
+            <div class="unimo-aura" aria-hidden="true"></div>
+
+            <div class="relative z-10 grid lg:grid-cols-[0.86fr_1.14fr] lg:items-stretch">
+              <div class="flex min-w-0 flex-col justify-between gap-6 p-5 sm:p-8 lg:p-10">
+                <div>
+                  <span class="unimo-brand">
+                    <span class="unimo-mark" aria-hidden="true"></span>
+                    <span>unimo <span class="unimo-beta">// beta</span></span>
+                  </span>
+
+                  <h3 class="unimo-title mt-5">
+                    One line. All your devices.
+                  </h3>
+
+                  <p class="unimo-copy mt-3 max-w-md">
+                    Open apps, find contacts and memos, sync files and clipboard, search the web, and ask private AI
+                    from one bar. Open-source, self-hostable, and end-to-end encrypted with post-quantum keys — only
+                    your devices can read what it keeps.
+                  </p>
+                </div>
+
+                <div class="flex flex-col items-start gap-3">
+                  <span class="unimo-cta w-full sm:w-auto">
+                    Visit unimo.app
+                    <svg
+                      class="size-4 shrink-0"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      aria-hidden="true"
+                    >
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                    </svg>
+                  </span>
+                  <p class="unimo-platforms">Android · GrapheneOS · Mac · Windows · Linux · Web</p>
+                </div>
+              </div>
+
+              <!-- MacBook + Phone peeking from the card edge so both launchers stay large and legible -->
+              <div class="unimo-peek" aria-hidden="true">
+                <div class="unimo-devices">
+                  <div class="unimo-laptop-lid">
+                    <div class="unimo-laptop-screen">
+                      <div class="unimo-notch"></div>
+                      <div class="unimo-menubar">
+                        <span class="unimo-menubar-left">
+                          <span class="unimo-menu-dot"></span>
+                          <span class="unimo-menu-pill"></span>
+                          <span class="unimo-menu-pill"></span>
+                        </span>
+                      </div>
+                      <div class="unimo-mac-bar">
+                        <span class="unimo-rings unimo-rings-mac"></span>
+                        <span class="unimo-mac-placeholder">Search anything…</span>
+                        <svg class="unimo-dots" viewBox="0 0 24 24" fill="currentColor">
+                          <circle cx="12" cy="5" r="2.2" />
+                          <circle cx="12" cy="12" r="2.2" />
+                          <circle cx="12" cy="19" r="2.2" />
+                        </svg>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="unimo-phone">
+                    <div class="unimo-phone-screen">
+                      <div class="unimo-phone-status">
+                        <span>12:28</span>
+                        <span class="unimo-phone-cam"></span>
+                        <span class="unimo-phone-bat"></span>
+                      </div>
+                      <div class="unimo-phone-bottom">
+                        <div class="unimo-phone-bar">
+                          <span class="unimo-rings unimo-rings-phone"></span>
+                          <span class="unimo-phone-placeholder">Search anything…</span>
+                          <svg class="unimo-dots" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="5" r="2.2" />
+                            <circle cx="12" cy="12" r="2.2" />
+                            <circle cx="12" cy="19" r="2.2" />
+                          </svg>
+                        </div>
+                        <span class="unimo-phone-home"></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
           </a>
-        </div>
 
-        <!-- Featured: unimo -->
-        <a
-          href="https://unimo.app"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="unimo-card group relative mt-8 block overflow-hidden rounded-3xl sm:mt-10"
-          data-reveal="card"
-        >
-          <div class="unimo-aura" aria-hidden="true"></div>
-
-          <div class="relative z-10 grid gap-10 p-6 sm:p-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-12 lg:p-12">
-            <div>
-              <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
-                <span class="unimo-brand">
-                  <span class="unimo-mark" aria-hidden="true"></span>
-                  <span>unimo</span>
-                  <span class="unimo-beta">// beta</span>
-                </span>
-                <span class="unimo-status"><i class="unimo-led" aria-hidden="true"></i>Seats open</span>
-              </div>
-
-              <h3 class="mt-6 font-display text-[clamp(1.85rem,4.4vw,3rem)] font-medium leading-[1.06] text-ink">
-                One line. All your devices.
+          <!-- Open-source repositories -->
+          <div class="mt-4 grid grid-cols-1 gap-4 lg:mt-6 lg:grid-cols-3">
+            <a
+              href="https://code.nolog.cz/thinking.tools/unimo-sdk-ts"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-card group"
+            >
+              <span class="repo-name text-[#2648b8]">unimo-sdk</span>
+              <h3 class="mt-2 font-display text-[1.375rem] font-medium leading-snug text-ink">
+                Post-quantum E2EE client SDK.
               </h3>
-
-              <p class="mt-3.5 max-w-xl leading-relaxed text-ink-2">
-                Open apps, find contacts and memos, sync files and clipboard, search the web, and ask private AI from
-                one quiet bar. End-to-end encrypted with post-quantum keys — only your devices can read what it keeps.
+              <p class="mt-2 mb-6 text-[0.9375rem] leading-relaxed text-ink-2">
+                Browser end-to-end encrypted client SDK for the unimo secure platform using ML-KEM-1024, ML-DSA-87, and
+                AES-256-GCM. Self-contained with zero runtime dependencies.
               </p>
-
-              <div class="mt-6 flex flex-wrap gap-2">
-                <span class="unimo-chip">End-to-end encrypted</span>
-                <span class="unimo-chip">Post-quantum</span>
-                <span class="unimo-chip">Self-hostable</span>
-                <span class="unimo-chip">Open-source</span>
-              </div>
-
-              <div class="mt-8 flex flex-wrap items-center gap-4">
-                <span class="unimo-cta">
-                  Visit unimo.app
+              <div class="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <img
+                    src="https://img.shields.io/badge/license-MIT-0f0f0e?style=flat&amp;labelColor=57544d"
+                    alt="MIT License"
+                    height="20"
+                    class="h-5 w-auto"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <span class="inline-link text-sm">
+                  code.nolog
                   <svg
-                    class="arr size-4"
+                    class="size-4 shrink-0"
                     viewBox="0 0 16 16"
                     fill="none"
                     stroke="currentColor"
-                    stroke-width="1.75"
+                    stroke-width="1.6"
                     aria-hidden="true"
                   >
                     <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
                   </svg>
                 </span>
-                <span class="meta">Private. Synced. Quiet.</span>
               </div>
-            </div>
+            </a>
 
-            <!-- Decorative preview echoing the unimo launcher bar -->
-            <div class="unimo-stage" aria-hidden="true">
-              <div class="unimo-frame">
-                <div class="unimo-bar">
-                  <span class="unimo-bar-icon">
-                    <span class="unimo-rings"></span>
-                  </span>
-                  <span class="unimo-bar-field">
-                    <span class="unimo-caret"></span>
-                    <span class="unimo-placeholder">Search anything…</span>
-                  </span>
-                  <span class="unimo-bar-icon unimo-bar-more">
-                    <svg viewBox="0 0 24 24" fill="currentColor">
-                      <circle cx="12" cy="5" r="2" />
-                      <circle cx="12" cy="12" r="2" />
-                      <circle cx="12" cy="19" r="2" />
-                    </svg>
-                  </span>
+            <a
+              href="https://code.nolog.cz/thinking.tools/tainted-love"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-card group"
+            >
+              <span class="repo-name text-[#5b21b6]">tainted-love</span>
+              <h3 class="mt-2 font-display text-[1.375rem] font-medium leading-snug text-ink">
+                Taint-tracking runtime for LLM agents.
+              </h3>
+              <p class="mt-2 mb-6 text-[0.9375rem] leading-relaxed text-ink-2">
+                Plan-then-execute QuickJS sandbox where every value keeps its origin and visibility label, so untrusted
+                data can't reach privileged actions.
+              </p>
+              <div class="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <img
+                    src="https://img.shields.io/badge/license-MIT-0f0f0e?style=flat&amp;labelColor=57544d"
+                    alt="MIT License"
+                    height="20"
+                    class="h-5 w-auto"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
                 </div>
-
-                <div class="unimo-list">
-                  <div class="unimo-row is-selected">
-                    <span class="unimo-row-icon">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                        <path
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                        />
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M8 13h8M8 17h5" />
-                      </svg>
-                    </span>
-                    <span class="unimo-row-body">
-                      <span class="unimo-row-title">Memos &amp; clipboard</span>
-                      <span class="unimo-row-desc">Sealed on device, synced everywhere</span>
-                    </span>
-                    <span class="unimo-kbd">↵</span>
-                  </div>
-
-                  <div class="unimo-row">
-                    <span class="unimo-row-icon">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                        <path
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          d="M2 6a2 2 0 0 1 2-2h4.2a2 2 0 0 1 1.4.6L11.4 6.4a2 2 0 0 0 1.4.6H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
-                        />
-                      </svg>
-                    </span>
-                    <span class="unimo-row-body">
-                      <span class="unimo-row-title">Apps, contacts &amp; files</span>
-                      <span class="unimo-row-desc">Type a few letters and it opens</span>
-                    </span>
-                  </div>
-
-                  <div class="unimo-row">
-                    <span class="unimo-row-icon">
-                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                        <path
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          d="M12 2c.9 5.4 4.6 9.1 10 10-5.4.9-9.1 4.6-10 10-.9-5.4-4.6-9.1-10-10 5.4-.9 9.1-4.6 10-10Z"
-                        />
-                      </svg>
-                    </span>
-                    <span class="unimo-row-body">
-                      <span class="unimo-row-title">Private search &amp; AI</span>
-                      <span class="unimo-row-desc">No logs, no training, forgotten after answer</span>
-                    </span>
-                  </div>
-                </div>
+                <span class="inline-link text-sm">
+                  code.nolog
+                  <svg
+                    class="size-4 shrink-0"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true"
+                  >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                  </svg>
+                </span>
               </div>
+            </a>
 
-              <p class="unimo-platforms">Android · GrapheneOS · Mac · Windows · Linux · Web</p>
-            </div>
+            <a
+              href="https://code.nolog.cz/thinking.tools/s3mini"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="repo-card group"
+            >
+              <span class="repo-name text-[#8a5204]">s3mini</span>
+              <h3 class="mt-2 font-display text-[1.375rem] font-medium leading-snug text-ink">
+                Lightweight S3-compatible client.
+              </h3>
+              <p class="mt-2 mb-6 text-[0.9375rem] leading-relaxed text-ink-2">
+                Minimal, zero-dependency S3 client for modern JavaScript and TypeScript across Node and browsers.
+              </p>
+              <div class="mt-auto flex flex-wrap items-center justify-between gap-2 border-t border-line pt-3">
+                <div class="flex flex-wrap items-center gap-1.5">
+                  <img
+                    src="https://img.shields.io/badge/license-MIT-0f0f0e?style=flat&amp;labelColor=57544d"
+                    alt="MIT License"
+                    height="20"
+                    class="h-5 w-auto"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                  <img
+                    src="https://img.shields.io/github/stars/good-lly/s3mini?style=flat&amp;labelColor=57544d&amp;color=0f0f0e"
+                    alt="GitHub stars"
+                    height="20"
+                    class="h-5 w-auto"
+                    loading="lazy"
+                    decoding="async"
+                    referrerpolicy="no-referrer"
+                  />
+                </div>
+                <span class="inline-link text-sm">
+                  code.nolog
+                  <svg
+                    class="size-4 shrink-0"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                    aria-hidden="true"
+                  >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                  </svg>
+                </span>
+              </div>
+            </a>
           </div>
-        </a>
-
-        <!-- Open-source repositories -->
-        <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
-          <a
-            href="https://code.nolog.cz/thinking.tools/unimo-sdk-ts"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="card-light group"
-            data-reveal="card"
-          >
-            <span class="chip chip-blue">unimo-sdk</span>
-            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
-              Post-quantum E2EE client SDK.
-            </h3>
-            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
-              Browser end-to-end encrypted client SDK for the unimo secure platform using ML-KEM-1024, ML-DSA-87, and
-              AES-256-GCM. Self-contained with zero runtime dependencies.
-            </p>
-            <p class="meta mb-4 mt-auto pt-5">typescript · webcrypto · cnsa 2.0</p>
-            <div class="flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="tag-mono">MIT</span>
-                <span class="tag-mono">npm</span>
-              </div>
-              <span class="arrow-link">
-                code.nolog
-                <svg
-                  class="arr size-4"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  aria-hidden="true"
-                >
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
-                </svg>
-              </span>
-            </div>
-          </a>
-
-          <a
-            href="https://code.nolog.cz/thinking.tools/tainted-love"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="card-light group"
-            data-reveal="card"
-          >
-            <span class="chip chip-violet">tainted-love</span>
-            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
-              Taint-tracking runtime for LLM agents.
-            </h3>
-            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
-              Plan-then-execute QuickJS sandbox where every value keeps its origin and visibility label, so untrusted
-              data can't reach privileged actions.
-            </p>
-            <p class="meta mb-4 mt-auto pt-5">typescript · quickjs · node &amp; web</p>
-            <div class="flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="tag-mono">MIT</span>
-              </div>
-              <span class="arrow-link">
-                code.nolog
-                <svg
-                  class="arr size-4"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  aria-hidden="true"
-                >
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
-                </svg>
-              </span>
-            </div>
-          </a>
-
-          <a
-            href="https://code.nolog.cz/thinking.tools/s3mini"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="card-light group"
-            data-reveal="card"
-          >
-            <span class="chip chip-amber">s3mini</span>
-            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
-              Lightweight S3-compatible client.
-            </h3>
-            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
-              Minimal, zero-dependency S3 client for modern JavaScript and TypeScript.
-            </p>
-            <p class="meta mb-4 mt-auto pt-5">typescript · zero-dep · node &amp; browsers</p>
-            <div class="flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
-              <div class="flex flex-wrap items-center gap-1.5">
-                <span class="tag-mono">MIT</span>
-                <span class="tag-mono">npm</span>
-              </div>
-              <span class="arrow-link">
-                code.nolog
-                <svg
-                  class="arr size-4"
-                  viewBox="0 0 16 16"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.6"
-                  aria-hidden="true"
-                >
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
-                </svg>
-              </span>
-            </div>
-          </a>
         </div>
       </section>
 
       <!-- About & Careers -->
-      <section id="careers" class="border-t border-ink/10">
-        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24 lg:py-32">
-          <div class="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
-            <div data-reveal>
-              <p class="eyebrow">About &amp; Careers</p>
-              <h2 class="mt-3 font-display text-[clamp(2rem,5.5vw,3.25rem)] font-medium leading-[1.05]">
+      <section id="careers">
+        <div class="shell py-12 sm:py-16 lg:py-20">
+          <div class="grid gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-16">
+            <div>
+              <h2 class="font-display text-[clamp(1.75rem,4vw,2.5rem)] font-medium leading-[1.12]">
                 A small team in Prague, tackling hard problems.
               </h2>
-              <p class="mt-6 max-w-xl leading-relaxed text-ink-2">
+              <p class="mt-4 max-w-xl text-[0.9375rem] leading-relaxed text-ink-2 sm:text-base">
                 We've spent years building privacy-first apps in the space of crypto wallets, developing software for
                 hardware products, doing cybersecurity work, and contributing to open-source and infrastructure tooling.
               </p>
-              <p class="mt-4 max-w-xl leading-relaxed text-ink-2">
+              <p class="mt-4 max-w-xl text-[0.9375rem] leading-relaxed text-ink-2 sm:text-base">
                 We're not actively hiring right now, but we're always glad to meet curious minds. Say hello at
                 <a href="mailto:careers@thinking.tools" class="link">careers@thinking.tools</a>.
               </p>
             </div>
 
-            <dl class="self-center" data-reveal>
-              <div class="border-t border-ink/10 py-5">
-                <dt class="flex items-baseline gap-4">
-                  <span class="meta text-[0.8rem]">01</span>
-                  <span class="font-outfit text-lg font-semibold">Empower agency</span>
-                </dt>
-                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">
-                  Clear, honest tools that treat users like humans, not metrics.
+            <dl class="space-y-6 self-start">
+              <div>
+                <dt class="text-base font-semibold text-ink">Open source</dt>
+                <dd class="mt-1 text-[0.9375rem] leading-relaxed text-ink-2">
+                  The code is public. Anyone can read how our software works, check what it sends, or fork it.
                 </dd>
               </div>
-              <div class="border-t border-ink/10 py-5">
-                <dt class="flex items-baseline gap-4">
-                  <span class="meta text-[0.8rem]">02</span>
-                  <span class="font-outfit text-lg font-semibold">Built to tinker</span>
-                </dt>
-                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">Fast, simple, open, and fork-able.</dd>
+              <div>
+                <dt class="text-base font-semibold text-ink">Transparent</dt>
+                <dd class="mt-1 text-[0.9375rem] leading-relaxed text-ink-2">
+                  No ads, no tracking, and no selling data. When we charge for a service, it is to pay for the servers.
+                </dd>
               </div>
-              <div class="border-y border-ink/10 py-5">
-                <dt class="flex items-baseline gap-4">
-                  <span class="meta text-[0.8rem]">03</span>
-                  <span class="font-outfit text-lg font-semibold">Open &amp; connected</span>
-                </dt>
-                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">
-                  Data lives where you point it, built on protocols that predate the attention economy.
+              <div>
+                <dt class="text-base font-semibold text-ink">Private &amp; secure</dt>
+                <dd class="mt-1 text-[0.9375rem] leading-relaxed text-ink-2">
+                  Encrypted on your device under your own keys, so even we cannot read what you keep.
                 </dd>
               </div>
             </dl>
@@ -491,23 +454,22 @@
       </section>
     </main>
 
-    <footer class="border-t border-ink/10 bg-paper-2">
-      <div class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
-        <div class="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+    <footer class="bg-paper-2">
+      <div class="shell py-12 sm:py-16">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:grid-cols-3 lg:grid-cols-[1.5fr_1fr_1fr_1fr] lg:gap-8">
           <!-- Company -->
-          <div class="col-span-2 lg:col-span-1">
-            <p class="foot-h">Company</p>
+          <div class="col-span-2 sm:col-span-3 lg:col-span-1">
             <img
               src="./src/assets/images/logo1.svg"
               width="926"
               height="202"
-              class="logo h-7 w-auto"
+              class="h-6 w-auto sm:h-7"
               alt="thinking.tools"
             />
             <p class="mt-4 max-w-xs text-sm leading-relaxed text-ink-2">
-              This page set no cookies and loaded nothing from anyone but us.
+              This page sets no cookies and uses no trackers.
             </p>
-            <address class="mt-5 text-sm not-italic leading-relaxed text-ink-2">
+            <address class="mt-4 text-sm not-italic leading-relaxed text-ink-2">
               <span class="font-medium text-ink">thinking.tools s.r.o.</span><br />
               Korunní 2569/108<br />
               101 00 Prague 10, Vinohrady<br />
@@ -520,10 +482,10 @@
             </p>
           </div>
 
-          <!-- Resources -->
-          <nav aria-label="Resources">
-            <p class="foot-h">Links</p>
-            <ul class="space-y-1.5">
+          <!-- Links -->
+          <nav aria-labelledby="foot-links">
+            <h3 id="foot-links" class="foot-h">Links</h3>
+            <ul class="space-y-1">
               <li>
                 <a href="https://unimo.app" class="foot-link" target="_blank" rel="noopener noreferrer">unimo</a>
               </li>
@@ -555,21 +517,22 @@
 
           <!-- Contact -->
           <div id="contact">
-            <p class="foot-h">Contact</p>
-            <ul class="space-y-1.5 text-sm">
-              <li class="flex min-h-[1.75rem] items-center gap-2">
+            <h3 class="foot-h">Contact</h3>
+            <ul class="space-y-1 text-sm">
+              <li class="flex min-h-9 items-center gap-2 sm:min-h-8">
                 <img
                   src="./src/assets/images/minime.jpg"
                   width="20"
                   height="20"
-                  loading="lazy"
                   alt=""
-                  class="size-5 shrink-0 rounded-full object-cover outline outline-1 outline-offset-[-1px] outline-ink/10"
+                  class="size-5 shrink-0 rounded-full object-cover ring-1 ring-inset ring-line"
                 />
                 <span class="text-ink-2">Peter Jensen</span>
               </li>
               <li>
-                <a href="mailto:peter@thinking.tools" class="foot-link">peter@thinking.tools</a>
+                <a href="mailto:peter@thinking.tools" class="foot-link break-all sm:break-normal"
+                  >peter@thinking.tools</a
+                >
               </li>
               <li>
                 <a
@@ -587,9 +550,9 @@
           </div>
 
           <!-- Follow -->
-          <nav aria-label="Social links">
-            <p class="foot-h">Follow</p>
-            <ul class="space-y-1.5">
+          <nav aria-labelledby="foot-follow">
+            <h3 id="foot-follow" class="foot-h">Follow</h3>
+            <ul class="space-y-1">
               <li>
                 <a
                   href="https://signal.group/#CjQKIG6miiB8LmfSuhcl2h7LQyceOHd3NgOCZcgRlAiJNfREEhAnYPRZZMqWyFU_WY0cRpbk"
@@ -632,10 +595,10 @@
 
         <!-- Bottom bar -->
         <div
-          class="mt-12 flex flex-col gap-4 border-t border-ink/10 pt-6 text-sm text-ink-2 sm:flex-row sm:items-center sm:justify-between"
+          class="mt-10 flex flex-col gap-3 border-t border-line pt-6 text-sm text-ink-2 sm:flex-row sm:items-center sm:justify-between"
         >
           <p>&copy; <span id="current-year">2026</span> thinking.tools s.r.o.</p>
-          <ul class="flex flex-wrap gap-x-6 gap-y-2">
+          <ul class="flex flex-wrap gap-x-6 gap-y-1">
             <li>
               <a
                 href="https://unimo.app/policies/index.html#privacy-policy"

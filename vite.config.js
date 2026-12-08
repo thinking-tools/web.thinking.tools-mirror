@@ -91,11 +91,11 @@ Taint-tracking runtime (TypeScript, MIT) for plan-then-execute LLM agents using 
 
 Minimal, zero-dependency S3-compatible client (TypeScript, MIT) for modern JavaScript and TypeScript across Node and browsers.
 
-## Principles
+## How we work
 
-- **Empower agency**: Clear, honest tools that treat users like humans, not metrics
-- **Built to tinker**: Fast, simple, open, and fork-able
-- **Open & connected**: Data lives where you point it, built on protocols that predate the attention economy
+- **Open source**: The code is public. Anyone can read how our software works, check what it sends, or fork it.
+- **Transparent**: No ads, no tracking, and no selling data. When we charge for a service, it is to pay for the servers.
+- **Private & secure**: Encrypted on your device under your own keys, so even we cannot read what you keep.
 
 ## Careers
 

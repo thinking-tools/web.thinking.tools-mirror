@@ -155,7 +155,7 @@
     gap: 0.25rem;
     padding: 0.5rem;
     border-radius: 1.25rem;
-    background: linear-gradient(165deg, rgb(255 255 255 / 0.96), rgb(255 255 255 / 0.88));
+    background: linear-gradient(165deg, #ffffff, rgb(255 255 255 / 0.97));
     -webkit-backdrop-filter: blur(24px) saturate(160%);
     backdrop-filter: blur(24px) saturate(160%);
     box-shadow:

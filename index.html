@@ -1,24 +1,26 @@
 <!doctype html>
-<html lang="en" data-theme="lofi">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
     <meta
       name="description"
-      t="content"
-      content="thinking.tools | Open technology that runs anywhere, works for everyone."
+      content="Open technology that runs anywhere, works for everyone. Open-source tools and infrastructure based in Europe."
     />
+    <meta name="theme-color" content="#fffefe" />
     <title>thinking.tools | Open technology that runs anywhere, works for everyone.</title>
 
-    <link rel="shortcut icon" type="image/svg+xml" href="./assets/images/thinkingtools_logo.svg" />
+    <link rel="canonical" href="https://thinking.tools/" />
 
-    <link rel="alternate" hreflang="en" href="https://thinking.tools/" />
-    <link rel="alternate" hreflang="es" href="https://thinking.tools/es" />
-    <link rel="alternate" hreflang="fr" href="https://thinking.tools/fr" />
-    <link rel="alternate" hreflang="de" href="https://thinking.tools/de" />
-    <link rel="alternate" hreflang="cs" href="https://thinking.tools/cs" />
-    <link rel="alternate" hreflang="x-default" href="https://thinking.tools/" />
+    <meta property="og:title" content="thinking.tools" />
+    <meta
+      property="og:description"
+      content="Open technology that runs anywhere, works for everyone. Open-source tools and infrastructure based in Europe."
+    />
+    <meta property="og:url" content="https://thinking.tools/" />
+    <meta property="og:site_name" content="thinking.tools" />
+    <meta property="og:type" content="website" />
 
     <link rel="icon" type="image/svg+xml" href="./src/assets/images/favicon/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="./src/assets/images/favicon/favicon-96x96.png" />
@@ -43,11 +45,12 @@
               "@type": "PostalAddress",
               "streetAddress": "Korunní 2569/108",
               "addressLocality": "Prague 10 - Vinohrady",
-              "postalCode": "10100",
+              "postalCode": "101 00",
               "addressCountry": "CZ"
             },
             "vatID": "CZ23956526",
             "sameAs": [
+              "https://unimo.app",
               "https://github.com/thinking-tools",
               "https://code.nolog.cz/thinking.tools",
               "https://www.linkedin.com/company/thinking-dot-tools",
@@ -65,642 +68,604 @@
             "url": "https://thinking.tools",
             "name": "thinking.tools",
             "publisher": { "@id": "https://thinking.tools/#organization" },
-            "inLanguage": ["en", "es", "fr", "de", "cs"]
+            "inLanguage": "en"
           }
         ]
       }
     </script>
   </head>
 
-  <body>
-    <div tx-context="homepage">
-      <div
-        class="bg-transparent text-base-content absolute top-0 z-30 flex h-16 w-full [transform:translate3d(0,0,0)] justify-center transition-shadow duration-100 print:hidden"
-      >
-        <div class="navbar bg-transparent pt-2 px-4 sm:px-6 lg:px-10">
-          <div class="navbar-start animate-on-load">
-            <a class="text-xl mx-2 sm:m-4"
-              ><img src="./src/assets/images/logo1.svg" class="logo h-8 sm:h-10" alt="thinking.tools"
-            /></a>
+  <body class="bg-paper font-outfit text-ink antialiased">
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header id="site-nav" class="nav fixed inset-x-0 top-0 z-40 print:hidden">
+      <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
+        <a href="#top" class="flex items-center py-2" aria-label="thinking.tools — home">
+          <img
+            src="./src/assets/images/logo1.svg"
+            width="926"
+            height="202"
+            class="logo h-7 w-auto sm:h-8"
+            alt="thinking.tools"
+          />
+        </a>
+
+        <nav aria-label="Sections" class="hidden items-center gap-1 md:flex">
+          <a href="#project" class="nav-link">Projects</a>
+          <a href="#careers" class="nav-link">Careers</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <button
+          id="menu-btn"
+          type="button"
+          class="menu-btn md:hidden"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open menu"
+        >
+          <svg
+            class="size-6"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <path class="icon-open" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16" />
+            <path class="icon-close hidden" stroke-linecap="round" d="M6 6l12 12M18 6L6 18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav id="mobile-menu" aria-label="Mobile navigation" class="mobile-menu md:hidden">
+        <a href="#project">Projects</a>
+        <a href="#careers">Careers</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- Hero: one idea — open systems, said quietly. -->
+      <section id="top" class="relative mx-auto max-w-6xl px-5 pb-16 pt-32 sm:px-8 sm:pt-40 lg:pb-24 lg:pt-48">
+        <h1
+          id="hero-h1"
+          class="font-display text-[clamp(2.05rem,7.6vw,4.9rem)] font-medium leading-[1.05] tracking-[-0.01em]"
+        >
+          <span class="h1-line" data-hero style="--d: 1">Building systems that respect</span>
+          <span class="h1-line" data-hero style="--d: 2"
+            >your
+            <span class="whitespace-nowrap"
+              ><span class="ul ul-blue" data-text="privacy" style="--ud: 0.85s">privacy</span>,</span
+            >
+            <span class="whitespace-nowrap"
+              ><span class="ul ul-violet" data-text="sovereignty" style="--ud: 1.05s">sovereignty</span>,</span
+            ></span
+          >
+          <span class="h1-line" data-hero style="--d: 3"
+            >and
+            <span class="whitespace-nowrap"
+              ><em class="font-normal"
+                ><span class="ul ul-amber" data-text="right to tinker" style="--ud: 1.25s">right to tinker</span></em
+              >.</span
+            ></span
+          >
+        </h1>
+        <p
+          id="hero-p"
+          class="mt-7 max-w-[34rem] text-[1.0625rem] leading-relaxed text-balance text-ink-2 sm:text-lg"
+          data-hero
+          style="--d: 4"
+        >
+          Open-source tools and infrastructure. Based in Europe.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-3" data-hero style="--d: 5">
+          <a class="btn btn-ink flex-auto sm:flex-none" href="#project">Explore projects</a>
+          <a class="btn btn-line flex-auto sm:flex-none" href="#careers">Our principles</a>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="project" class="mx-auto max-w-6xl px-5 pb-20 sm:px-8 lg:pb-28">
+        <div class="flex flex-wrap items-end justify-between gap-x-8 gap-y-4" data-reveal>
+          <div>
+            <p class="eyebrow">Projects</p>
+            <h2 class="mt-3 font-display text-[clamp(2rem,5.5vw,3.25rem)] font-medium leading-[1.05]">
+              What we're building.
+            </h2>
           </div>
-          <div class="navbar-center hidden lg:flex bg-transparent">
-            <ul class="menu menu-horizontal rounded-full transition duration-900 hover:drop-shadow-2xl">
-              <li class="animate-on-load">
-                <a href="#project" class="rounded-full p-2 px-4 transition duration-200">Projects</a>
+          <a
+            href="https://code.nolog.cz/thinking.tools"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="arrow-link pb-1.5"
+          >
+            All repositories
+            <svg
+              class="arr size-4"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              aria-hidden="true"
+            >
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+            </svg>
+          </a>
+        </div>
+
+        <!-- Featured: unimo -->
+        <a
+          href="https://unimo.app"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="unimo-card group relative mt-8 block overflow-hidden rounded-3xl sm:mt-10"
+          data-reveal="card"
+        >
+          <div class="unimo-aura" aria-hidden="true"></div>
+
+          <div class="relative z-10 grid gap-10 p-6 sm:p-10 lg:grid-cols-[1.08fr_0.92fr] lg:items-center lg:gap-12 lg:p-12">
+            <div>
+              <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <span class="unimo-brand">
+                  <span class="unimo-mark" aria-hidden="true"></span>
+                  <span>unimo</span>
+                  <span class="unimo-beta">// beta</span>
+                </span>
+                <span class="unimo-status"><i class="unimo-led" aria-hidden="true"></i>Seats open</span>
+              </div>
+
+              <h3 class="mt-6 font-display text-[clamp(1.85rem,4.4vw,3rem)] font-medium leading-[1.06] text-ink">
+                One line. All your devices.
+              </h3>
+
+              <p class="mt-3.5 max-w-xl leading-relaxed text-ink-2">
+                Open apps, find contacts and memos, sync files and clipboard, search the web, and ask private AI from
+                one quiet bar. End-to-end encrypted with post-quantum keys — only your devices can read what it keeps.
+              </p>
+
+              <div class="mt-6 flex flex-wrap gap-2">
+                <span class="unimo-chip">End-to-end encrypted</span>
+                <span class="unimo-chip">Post-quantum</span>
+                <span class="unimo-chip">Self-hostable</span>
+                <span class="unimo-chip">Open-source</span>
+              </div>
+
+              <div class="mt-8 flex flex-wrap items-center gap-4">
+                <span class="unimo-cta">
+                  Visit unimo.app
+                  <svg
+                    class="arr size-4"
+                    viewBox="0 0 16 16"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    aria-hidden="true"
+                  >
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                  </svg>
+                </span>
+                <span class="meta">Private. Synced. Quiet.</span>
+              </div>
+            </div>
+
+            <!-- Decorative preview echoing the unimo launcher bar -->
+            <div class="unimo-stage" aria-hidden="true">
+              <div class="unimo-frame">
+                <div class="unimo-bar">
+                  <span class="unimo-bar-icon">
+                    <span class="unimo-rings"></span>
+                  </span>
+                  <span class="unimo-bar-field">
+                    <span class="unimo-caret"></span>
+                    <span class="unimo-placeholder">Search anything…</span>
+                  </span>
+                  <span class="unimo-bar-icon unimo-bar-more">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <circle cx="12" cy="5" r="2" />
+                      <circle cx="12" cy="12" r="2" />
+                      <circle cx="12" cy="19" r="2" />
+                    </svg>
+                  </span>
+                </div>
+
+                <div class="unimo-list">
+                  <div class="unimo-row is-selected">
+                    <span class="unimo-row-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                        />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M8 13h8M8 17h5" />
+                      </svg>
+                    </span>
+                    <span class="unimo-row-body">
+                      <span class="unimo-row-title">Memos &amp; clipboard</span>
+                      <span class="unimo-row-desc">Sealed on device, synced everywhere</span>
+                    </span>
+                    <span class="unimo-kbd">↵</span>
+                  </div>
+
+                  <div class="unimo-row">
+                    <span class="unimo-row-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M2 6a2 2 0 0 1 2-2h4.2a2 2 0 0 1 1.4.6L11.4 6.4a2 2 0 0 0 1.4.6H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="unimo-row-body">
+                      <span class="unimo-row-title">Apps, contacts &amp; files</span>
+                      <span class="unimo-row-desc">Type a few letters and it opens</span>
+                    </span>
+                  </div>
+
+                  <div class="unimo-row">
+                    <span class="unimo-row-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                        <path
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          d="M12 2c.9 5.4 4.6 9.1 10 10-5.4.9-9.1 4.6-10 10-.9-5.4-4.6-9.1-10-10 5.4-.9 9.1-4.6 10-10Z"
+                        />
+                      </svg>
+                    </span>
+                    <span class="unimo-row-body">
+                      <span class="unimo-row-title">Private search &amp; AI</span>
+                      <span class="unimo-row-desc">No logs, no training, forgotten after answer</span>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="unimo-platforms">Android · GrapheneOS · Mac · Windows · Linux · Web</p>
+            </div>
+          </div>
+        </a>
+
+        <!-- Open-source repositories -->
+        <div class="mt-5 grid grid-cols-1 gap-5 lg:grid-cols-3">
+          <a
+            href="https://code.nolog.cz/thinking.tools/unimo-sdk-ts"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-light group"
+            data-reveal="card"
+          >
+            <span class="chip chip-blue">unimo-sdk</span>
+            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
+              Post-quantum E2EE client SDK.
+            </h3>
+            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
+              Browser end-to-end encrypted client SDK for the unimo secure platform using ML-KEM-1024, ML-DSA-87, and
+              AES-256-GCM. Self-contained with zero runtime dependencies.
+            </p>
+            <p class="meta mb-5 mt-4">typescript · webcrypto · cnsa 2.0</p>
+            <div class="mt-auto flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="tag-mono">MIT</span>
+                <span class="tag-mono">npm</span>
+              </div>
+              <span class="arrow-link">
+                code.nolog
+                <svg
+                  class="arr size-4"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <a
+            href="https://code.nolog.cz/thinking.tools/tainted-love"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-light group"
+            data-reveal="card"
+          >
+            <span class="chip chip-violet">tainted-love</span>
+            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
+              Taint-tracking runtime for LLM agents.
+            </h3>
+            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
+              Plan-then-execute QuickJS sandbox where every value keeps its origin and visibility label, so untrusted
+              data can't reach privileged actions.
+            </p>
+            <p class="meta mb-5 mt-4">typescript · quickjs · node &amp; web</p>
+            <div class="mt-auto flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="tag-mono">MIT</span>
+              </div>
+              <span class="arrow-link">
+                code.nolog
+                <svg
+                  class="arr size-4"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                </svg>
+              </span>
+            </div>
+          </a>
+
+          <a
+            href="https://code.nolog.cz/thinking.tools/s3mini"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="card-light group"
+            data-reveal="card"
+          >
+            <span class="chip chip-amber">s3mini</span>
+            <h3 class="mt-4 font-display text-[1.5rem] font-medium leading-tight sm:text-[1.65rem]">
+              Lightweight S3-compatible client.
+            </h3>
+            <p class="mt-2.5 text-[0.95rem] leading-relaxed text-ink-2">
+              Minimal, zero-dependency S3 client for modern JavaScript and TypeScript.
+            </p>
+            <p class="meta mb-5 mt-4">typescript · zero-dep · node &amp; browsers</p>
+            <div class="mt-auto flex items-center justify-between gap-3 border-t border-ink/10 pt-4">
+              <div class="flex flex-wrap items-center gap-1.5">
+                <span class="tag-mono">MIT</span>
+                <span class="tag-mono">npm</span>
+              </div>
+              <span class="arrow-link">
+                code.nolog
+                <svg
+                  class="arr size-4"
+                  viewBox="0 0 16 16"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  aria-hidden="true"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8h9M8.5 4.5 12 8l-3.5 3.5" />
+                </svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- About & Careers -->
+      <section id="careers" class="border-t border-ink/10">
+        <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 sm:py-24 lg:py-32">
+          <div class="grid gap-12 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20">
+            <div data-reveal>
+              <p class="eyebrow">About &amp; Careers</p>
+              <h2 class="mt-3 font-display text-[clamp(2rem,5.5vw,3.25rem)] font-medium leading-[1.05]">
+                A small team in Prague, tackling hard problems.
+              </h2>
+              <p class="mt-6 max-w-xl leading-relaxed text-ink-2">
+                We've spent years building privacy-first apps in the space of crypto wallets, developing software for
+                hardware products, doing cybersecurity work, and contributing to open-source and infrastructure tooling.
+              </p>
+              <p class="mt-4 max-w-xl leading-relaxed text-ink-2">
+                We're not actively hiring right now, but we're always glad to meet curious minds. Say hello at
+                <a href="mailto:careers@thinking.tools" class="link">careers@thinking.tools</a>.
+              </p>
+            </div>
+
+            <dl class="self-center" data-reveal>
+              <div class="border-t border-ink/10 py-5">
+                <dt class="flex items-baseline gap-4">
+                  <span class="meta text-[0.8rem]">01</span>
+                  <span class="font-outfit text-lg font-semibold">Empower agency</span>
+                </dt>
+                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">
+                  Clear, honest tools that treat users like humans, not metrics.
+                </dd>
+              </div>
+              <div class="border-t border-ink/10 py-5">
+                <dt class="flex items-baseline gap-4">
+                  <span class="meta text-[0.8rem]">02</span>
+                  <span class="font-outfit text-lg font-semibold">Built to tinker</span>
+                </dt>
+                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">Fast, simple, open, and fork-able.</dd>
+              </div>
+              <div class="border-y border-ink/10 py-5">
+                <dt class="flex items-baseline gap-4">
+                  <span class="meta text-[0.8rem]">03</span>
+                  <span class="font-outfit text-lg font-semibold">Open &amp; connected</span>
+                </dt>
+                <dd class="mt-1.5 pl-9 leading-relaxed text-ink-2">
+                  Data lives where you point it, built on protocols that predate the attention economy.
+                </dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-ink/10 bg-paper-2">
+      <div class="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
+        <div class="grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-[1.5fr_1fr_1fr_1fr]">
+          <!-- Company -->
+          <div class="col-span-2 lg:col-span-1">
+            <p class="foot-h">Company</p>
+            <img
+              src="./src/assets/images/logo1.svg"
+              width="926"
+              height="202"
+              class="logo h-7 w-auto"
+              alt="thinking.tools"
+            />
+            <p class="mt-4 max-w-xs text-sm leading-relaxed text-ink-2">
+              This page set no cookies and loaded nothing from anyone but us.
+            </p>
+            <address class="mt-5 text-sm not-italic leading-relaxed text-ink-2">
+              <span class="font-medium text-ink">thinking.tools s.r.o.</span><br />
+              Korunní 2569/108<br />
+              101 00 Prague 10, Vinohrady<br />
+              Czechia, EU
+            </address>
+            <p class="mt-3 text-sm leading-relaxed text-ink-2">
+              <span class="font-medium text-ink">Company ID:</span> 23956526<br />
+              <span class="font-medium text-ink">VAT ID:</span> CZ23956526<br />
+              <span class="font-medium text-ink">Registration:</span> Prague Municipal Court
+            </p>
+          </div>
+
+          <!-- Resources -->
+          <nav aria-label="Resources">
+            <p class="foot-h">Links</p>
+            <ul class="space-y-1.5">
+              <li>
+                <a href="https://unimo.app" class="foot-link" target="_blank" rel="noopener noreferrer">unimo</a>
               </li>
-              <!-- <li class="animate-on-load">
-                <a href="/solutions" class="rounded-full p-2 px-4 transition duration-200">Solutions</a>
-              </li> -->
-              <li class="animate-on-load">
-                <a href="#subscribe" class="rounded-full p-2 px-4 transition duration-200">Updates</a>
+              <li>
+                <a
+                  href="https://code.nolog.cz/thinking.tools"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Source code</a
+                >
               </li>
-              <li class="animate-on-load">
-                <a class="rounded-full p-2 px-4 transition duration-200" href="#careers"><span>Careers</span> </a>
+              <li>
+                <a
+                  href="https://thinking-tools.instatus.com"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Status page</a
+                >
               </li>
-              <li class="animate-on-load">
-                <a href="#contact" class="rounded-full p-2 px-4 transition duration-200">Contact</a>
+              <li>
+                <a href="https://unimo.fider.io/" class="foot-link" target="_blank" rel="noopener noreferrer"
+                  >Feedback</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <!-- Contact -->
+          <div id="contact">
+            <p class="foot-h">Contact</p>
+            <ul class="space-y-1.5 text-sm">
+              <li class="flex min-h-[1.75rem] items-center gap-2">
+                <img
+                  src="./src/assets/images/minime.jpg"
+                  width="20"
+                  height="20"
+                  loading="lazy"
+                  alt=""
+                  class="size-5 shrink-0 rounded-full object-cover outline outline-1 outline-offset-[-1px] outline-ink/10"
+                />
+                <span class="text-ink-2">Peter Jensen</span>
+              </li>
+              <li>
+                <a href="mailto:peter@thinking.tools" class="foot-link">peter@thinking.tools</a>
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/peter-jnsn/"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a href="mailto:security@thinking.tools" class="foot-link">Report a bug</a>
               </li>
             </ul>
           </div>
-          <div class="navbar-end animate-on-load">
-            <!-- <div class="dropdown dropdown-end">
-              <div tabindex="0" role="button" class="btn m-1 btn-ghost rounded-full text-xs sm:text-sm px-2 sm:px-4">
-                <svg class="text-base-content/70 size-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
-                  <path
-                    stroke-linejoin="round"
-                    stroke-linecap="round"
-                    stroke-width="2"
-                    fill="none"
-                    stroke="#000000"
-                    d="M12 21a9 9 0 1 0 0-18m0 18a9 9 0 1 1 0-18m0 18c2.761 0 3.941-5.163 3.941-9S14.761 3 12 3m0 18c-2.761 0-3.941-5.163-3.941-9S9.239 3 12 3M3.5 9h17m-17 6h17"
-                  ></path>
-                </svg>
-                <span class="hidden sm:inline" data-current-lang>English</span>
-              </div>
-              <ul
-                tabindex="0"
-                class="dropdown-content menu bg-base-100 rounded-box z-[100] w-52 p-2 shadow-lg max-h-[60vh] overflow-y-auto"
-              >
-                <li><a data-lang="cs">Česky</a></li>
-                <li><a data-lang="de">Deutsch</a></li>
-                <li><a data-lang="en">English</a></li>
-                <li><a data-lang="es">Español</a></li>
-                <li><a data-lang="fr">Français</a></li>
-                <li><a data-lang="it">Italiano</a></li>
-                <li><a data-lang="hu">Magyar</a></li>
-                <li><a data-lang="pl">Polski</a></li>
-                <li><a data-lang="pt">Português</a></li>
-                <li><a data-lang="sk">Slovensky</a></li>
-                <li><a data-lang="uk">український</a></li>
-              </ul>
-            </div> -->
-          </div>
-        </div>
-      </div>
-      <div class="hero hero-background golden-height">
-        <div class="hero-content text-center px-4 sm:px-6 lg:px-8">
-          <div class="max-w-full lg:max-w-4xl">
-            <h1
-              id="hero-h1"
-              class="text-3xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold animate-on-load"
-              t="_key:hero.title"
-            >
-              Building systems that respect your <span class="c-bright-blue-border-bottom">privacy</span>,
-              <span class="c-purple-violet-border-bottom">sovereignty</span>, and
-              <span class="c-true-orange-border-bottom">right to tinker</span>.
-            </h1>
-            <p
-              id="hero-p"
-              class="py-6 max-w-3xl mx-auto animate-on-load text-base sm:text-lg text-gray-600 px-4"
-              data-t
-            >
-              Open-source tools and infrastructure. Based in Europe.
-            </p>
-          </div>
-        </div>
-      </div>
 
-      <div class="content projects px-4 sm:px-6 lg:px-8 py-2 sm:py-5" id="project">
-        <section class="flex text-center xl:justify-start">
-          <div
-            id="project-group"
-            class="mx-auto w-full max-w-[90vw] bg-stone-900 rounded-2xl sm:rounded-3xl relative group overflow-hidden project"
-          >
-            <canvas id="project-canvas" class="absolute inset-0 w-full h-full rounded-2xl sm:rounded-3xl"></canvas>
-            <div
-              class="block w-full relative z-10 py-6 sm:py-8 lg:py-10 px-4 sm:px-6 lg:px-10 transition-transform duration-300 hover:scale-98 flex flex-col justify-between text-white min-h-[240px] sm:min-h-[300px] lg:min-h-[32vh]"
-            >
-              <div class="text-left">
-                <div class="flex flex-wrap items-center gap-2 mb-2 outfit-font">
-                  <span
-                    class="inline-flex items-center rounded-md bg-green-400/10 px-2 py-1 text-xs font-medium text-green-400 inset-ring inset-ring-green-500/20"
-                    t
-                    >Project UNIMO</span
-                  >
-                </div>
-                <h4
-                  class="text-xl sm:text-2xl lg:text-4xl font-bold opacity-90 group-hover:opacity-100 duration-200 mb-3 outfit-font"
-                  t
-                >
-                  Encrypted sync platform for everyone.
-                </h4>
-                <span class="text-sm sm:text-base text-gray-400 max-w-3xl block" t
-                  >End-to-end encrypted file, photo, note, and clipboard sync across iOS, Android, and desktop. Fully
-                  open-source, self-hostable, and built with post-quantum cryptography so your data stays yours — today
-                  and tomorrow.</span
-                >
-              </div>
-            </div>
-          </div>
-        </section>
-        <section class="flex text-center xl:justify-start mt-4 sm:mt-6">
-          <div class="mx-auto w-full max-w-[90vw] grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-            <a
-              href="https://code.nolog.cz/thinking.tools/snitchr"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="bg-stone-50 rounded-2xl sm:rounded-3xl relative group overflow-hidden project border border-stone-200 block transition-all duration-300 hover:shadow-lg hover:border-stone-300"
-            >
-              <div
-                class="w-full relative z-10 py-6 sm:py-8 px-5 sm:px-8 flex flex-col justify-between h-full min-h-[240px] sm:min-h-[300px]"
-              >
-                <div class="text-left">
-                  <p class="text-xs text-gray-500 mb-2 outfit-font">
-                    <span
-                      class="inline-flex items-center rounded-md bg-cyan-500/10 px-2 py-1 text-xs font-medium text-cyan-700 inset-ring inset-ring-cyan-500/20"
-                      >snitchr.sh</span
-                    >
-                  </p>
-                  <h5
-                    class="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 opacity-90 group-hover:opacity-100 duration-200 mb-3 outfit-font"
-                  >
-                    Self-hosted infrastructure monitoring.
-                  </h5>
-                  <span class="text-sm sm:text-base text-gray-500 block mb-4"
-                    >Monitoring and alerting for Debian/MacOS. Pure bash, zero dependencies.</span
-                  >
-                </div>
-                <div class="text-left flex flex-wrap items-center gap-2 mt-auto">
-                  <img
-                    src="https://img.shields.io/badge/license-MIT-blue.svg"
-                    alt="MIT License"
-                    class="h-5"
-                    loading="lazy"
-                  />
-                  <span
-                    class="text-sm text-gray-400 group-hover:text-cyan-600 transition-colors duration-200 font-medium ml-auto"
-                    >View on code.nolog &rarr;</span
-                  >
-                </div>
-              </div>
-            </a>
-            <a
-              href="https://code.nolog.cz/thinking.tools/s3mini"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="bg-stone-50 rounded-2xl sm:rounded-3xl relative group overflow-hidden project border border-stone-200 block transition-all duration-300 hover:shadow-lg hover:border-stone-300"
-            >
-              <div
-                class="w-full relative z-10 py-6 sm:py-8 px-5 sm:px-8 flex flex-col justify-between h-full min-h-[240px] sm:min-h-[300px]"
-              >
-                <div class="text-left">
-                  <p class="text-xs text-gray-500 mb-2 outfit-font">
-                    <span
-                      class="inline-flex items-center rounded-md bg-amber-500/10 px-2 py-1 text-xs font-medium text-amber-700 inset-ring inset-ring-amber-500/20"
-                      >s3mini</span
-                    >
-                  </p>
-                  <h5
-                    class="text-xl sm:text-2xl lg:text-3xl font-bold text-gray-900 opacity-90 group-hover:opacity-100 duration-200 mb-3 outfit-font"
-                  >
-                    Lightweight S3-compatible client.
-                  </h5>
-                  <span class="text-sm sm:text-base text-gray-500 block mb-4"
-                    >Minimal, zero-dependency S3 client for modern JavaScript and TypeScript.</span
-                  >
-                </div>
-                <div class="text-left flex flex-wrap items-center gap-2 mt-auto">
-                  <img
-                    src="https://img.shields.io/badge/license-MIT-blue.svg"
-                    alt="MIT License"
-                    class="h-5"
-                    loading="lazy"
-                  />
-                  <img
-                    src="https://img.shields.io/github/stars/good-lly/s3mini?color=green"
-                    alt="Stars"
-                    class="h-5"
-                    loading="lazy"
-                  />
-                  <img
-                    src="https://img.shields.io/npm/dm/s3mini?color=orange"
-                    alt="Monthly Downloads"
-                    class="h-5"
-                    loading="lazy"
-                  />
-                  <span
-                    class="text-sm text-gray-400 group-hover:text-amber-600 transition-colors duration-200 font-medium ml-auto"
-                    >View on code.nolog &rarr;</span
-                  >
-                </div>
-              </div>
-            </a>
-          </div>
-        </section>
-      </div>
-      <section class="about px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-18 xl:py-40 2xl:py-60" id="careers">
-        <div class="mx-auto w-full max-w-6xl">
-          <div class="text-center animate-on-load">
-            <p class="text-xs text-gray-500 uppercase tracking-wide mb-3 outfit-font">About & Careers</p>
-            <p class="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto mb-4">
-              We've spent years building privacy-first apps in space of crypto wallets, developing software for hardware
-              products, doing cybersecurity work and contributing to open-source and infrastructure tooling.
-            </p>
-            <p class="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto">
-              We're not actively hiring right now, but we're always glad to meet curious minds. Say hello at
-              <a href="mailto:careers@thinking.tools" class="text-blue-500 hover:underline">careers@thinking.tools</a>.
-            </p>
-          </div>
-        </div>
-      </section>
-      <section class="subscribe px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-18 xl:py-40 2xl:py-60" id="subscribe">
-        <div class="mx-auto w-full max-w-5xl rounded-2xl sm:rounded-3xl p-6 sm:p-8 lg:p-10">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 items-center">
-            <!-- Left Column -->
-            <div class="text-left">
-              <p class="text-xs text-gray-500 uppercase tracking-wide mb-2 outfit-font">Updates</p>
-              <h4 class="text-2xl sm:text-3xl font-bold text-gray-900" t="_key:subscribe.title">
-                You can follow our news here.<br />Subscribe with email or keep in touch via
+          <!-- Follow -->
+          <nav aria-label="Social links">
+            <p class="foot-h">Follow</p>
+            <ul class="space-y-1.5">
+              <li>
                 <a
                   href="https://signal.group/#CjQKIG6miiB8LmfSuhcl2h7LQyceOHd3NgOCZcgRlAiJNfREEhAnYPRZZMqWyFU_WY0cRpbk"
-                  class="text-nowrap text-blue-500"
-                  >Signal group</a
-                >.
-              </h4>
-            </div>
-
-            <!-- Right Column -->
-            <div class="text-left">
-              <p class="text-sm text-gray-600 mb-4 md:mt-12">
-                Subscribe to our newsletter to receive the latest news and updates about upcoming projects and changes.
-                No spam, no junk, no data selling.
-              </p>
-              <form id="subscribe-form" class="w-full">
-                <div
-                  class="flex flex-col sm:flex-row items-stretch sm:items-center border-b border-gray-300 py-2 gap-2 sm:gap-0"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Signal</a
                 >
-                  <input
-                    id="email-input"
-                    class="appearance-none bg-transparent border-none w-full text-gray-700 sm:mr-3 py-1 px-2 leading-tight focus:outline-none"
-                    type="email"
-                    t="placeholder"
-                    placeholder="Your email address"
-                    aria-label="Email address"
-                    required
-                  />
-                  <button
-                    id="subscribe-btn"
-                    class="flex-shrink-0 bg-green-500 hover:bg-green-700 disabled:bg-gray-400 text-white font-semibold py-2 px-4 rounded w-full sm:w-auto transition-colors"
-                    type="submit"
-                    t
-                  >
-                    Subscribe
-                  </button>
-                </div>
-                <p id="form-message" class="text-sm mt-2 hidden"></p>
-              </form>
-
-              <script>
-                (function () {
-                  const API = 'https://subs-collector.jensenwtfwtf.workers.dev/subscribe';
-                  const form = document.getElementById('subscribe-form');
-                  const input = document.getElementById('email-input');
-                  const btn = document.getElementById('subscribe-btn');
-                  const msg = document.getElementById('form-message');
-
-                  const showMsg = (text, isError) => {
-                    msg.textContent = text;
-                    msg.className = `text-sm mt-2 ${isError ? 'text-red-500' : 'text-green-600'}`;
-                  };
-
-                  form.addEventListener('submit', async e => {
-                    e.preventDefault();
-                    const email = input.value.trim();
-
-                    btn.disabled = true;
-                    btn.textContent = 'Subscribing...';
-                    msg.className = 'text-sm mt-2 hidden';
-
-                    try {
-                      const res = await fetch(API, {
-                        method: 'POST',
-                        headers: { 'Content-Type': 'application/json' },
-                        body: JSON.stringify({ email }),
-                      });
-
-                      const data = await res.json();
-
-                      if (res.ok) {
-                        showMsg("Thanks! You're subscribed.", false);
-                        input.value = '';
-                      } else {
-                        showMsg(data.error || 'Something went wrong', true);
-                      }
-                    } catch {
-                      showMsg('Network error. Please try again.', true);
-                    } finally {
-                      btn.disabled = false;
-                      btn.textContent = 'Subscribe';
-                    }
-                  });
-                })();
-              </script>
-            </div>
-          </div>
+              </li>
+              <li>
+                <a
+                  href="https://bsky.app/profile/thinkingtools.bsky.social"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Bluesky</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/thinking-tools"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/company/thinking-dot-tools"
+                  class="foot-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </nav>
         </div>
-      </section>
-      <footer class="bg-gray-50 border-t border-gray-200">
-        <div class="px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
-          <div class="max-w-6xl mx-auto">
-            <!-- Main Footer Content -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
-              <!-- Company Info Column -->
-              <div>
-                <h3 class="font-semibold text-gray-900 mb-4 text-base outfit-font">Company</h3>
-                <div class="text-sm text-gray-600 space-y-2">
-                  <p class="font-medium">thinking.tools s.r.o.</p>
-                  <p>
-                    Korunní 2569/108<br />
-                    Prague 10 - Vinohrady, 10100<br />
-                    Czechia 🇨🇿 🇪🇺
-                  </p>
-                  <p class="mt-3">
-                    <span class="font-medium">VAT ID:</span>
-                    <span>CZ23956526</span><br />
-                    <span class="font-medium">Company ID:</span>
-                    <span>23956526</span><br />
-                    <span class="font-medium">Registration:</span>
-                    <span>Prague Municipal Court</span>
-                  </p>
-                </div>
-              </div>
 
-              <!-- Quick Links Column -->
-              <div>
-                <h3 class="font-semibold text-gray-900 mb-4 text-base outfit-font">External Links</h3>
-                <ul class="text-sm text-gray-600 space-y-2">
-                  <!-- <li>
-                    <a href="/solutions" class="hover:text-gray-900 hover:underline transition duration-200" data-t
-                      >AI Solutions</a
-                    >
-                  </li> -->
-                  <li>
-                    <a
-                      href="https://code.nolog.cz/thinking.tools"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      t
-                      >Projects</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://thinking-tools.instatus.com"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      data-t
-                      >Status Page</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://app.transifex.com/thinkingtools/web-homepage"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      data-t
-                      >Translations</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="mailto:security@thinking.tools"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >Report bug</a
-                    >
-                  </li>
-                </ul>
-              </div>
-
-              <!-- Contact Column -->
-              <div id="contact">
-                <h3 class="font-semibold text-gray-900 mb-4 text-base outfit-font">Contact</h3>
-                <div class="text-sm text-gray-600 space-y-3">
-                  <p class="flex items-start">
-                    <img
-                      src="./src/assets/images/minime.jpg"
-                      alt="thinking.tools"
-                      class="w-5 h-5 mr-2 mt-0.5 flex-shrink-0 rounded-full"
-                    />
-
-                    <span class="hover:text-gray-900" t>Peter Jensen</span>
-                  </p>
-                  <p class="flex items-start">
-                    <svg
-                      class="w-5 h-5 mr-2 mt-0.5 flex-shrink-0"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                      ></path>
-                    </svg>
-                    <a href="mailto:peter@thinking.tools" class="hover:text-gray-900 hover:underline" t
-                      >peter@thinking.tools</a
-                    >
-                  </p>
-                  <p class="flex items-start">
-                    <svg
-                      class="w-5 h-5 mr-2 mt-0.5 flex-shrink-0"
-                      aria-hidden="true"
-                      xmlns="http://www.w3.org/2000/svg"
-                      width="24"
-                      height="24"
-                      fill="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        fill-rule="evenodd"
-                        d="M12.51 8.796v1.697a3.738 3.738 0 0 1 3.288-1.684c3.455 0 4.202 2.16 4.202 4.97V19.5h-3.2v-5.072c0-1.21-.244-2.766-2.128-2.766-1.827 0-2.139 1.317-2.139 2.676V19.5h-3.19V8.796h3.168ZM7.2 6.106a1.61 1.61 0 0 1-.988 1.483 1.595 1.595 0 0 1-1.743-.348A1.607 1.607 0 0 1 5.6 4.5a1.601 1.601 0 0 1 1.6 1.606Z"
-                        clip-rule="evenodd"
-                      />
-                      <path d="M7.2 8.809H4V19.5h3.2V8.809Z" />
-                    </svg>
-
-                    <a href="https://www.linkedin.com/in/peter-jnsn/" class="hover:text-gray-900 hover:underline"
-                      >LinkedIn</a
-                    >
-                  </p>
-                  <!-- <p class="flex items-start">
-                    <svg
-                      class="w-5 h-5 mr-2 mt-0.5 flex-shrink-0"
-                      fill="none"
-                      stroke="currentColor"
-                      viewBox="0 0 24 24"
-                    >
-                      <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
-                      ></path>
-                      <path
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        stroke-width="2"
-                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
-                      ></path>
-                    </svg>
-                    <span>Prague, Czech Republic</span>
-                  </p> -->
-                </div>
-              </div>
-
-              <!-- Social Media Column -->
-              <div>
-                <h3 class="font-semibold text-gray-900 mb-4 text-base outfit-font">Follow Us</h3>
-                <ul class="text-sm text-gray-600 space-y-2">
-                  <li>
-                    <a
-                      href="https://code.nolog.cz/thinking.tools"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >code.nolog</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://github.com/thinking-tools"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >Github</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://bsky.app/profile/thinkingtools.bsky.social"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >Bluesky</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://signal.group/#CjQKIG6miiB8LmfSuhcl2h7LQyceOHd3NgOCZcgRlAiJNfREEhAnYPRZZMqWyFU_WY0cRpbk"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >Signal</a
-                    >
-                  </li>
-                  <li>
-                    <a
-                      href="https://www.linkedin.com/company/thinking-dot-tools"
-                      class="hover:text-gray-900 hover:underline transition duration-200"
-                      >LinkedIn</a
-                    >
-                  </li>
-                </ul>
-              </div>
-            </div>
-
-            <!-- Bottom Bar -->
-            <div class="pt-6 border-t border-gray-200">
-              <div
-                class="flex flex-col sm:flex-row justify-between items-center text-sm text-gray-500 space-y-4 sm:space-y-0"
+        <!-- Bottom bar -->
+        <div
+          class="mt-12 flex flex-col gap-4 border-t border-ink/10 pt-6 text-sm text-ink-2 sm:flex-row sm:items-center sm:justify-between"
+        >
+          <p>&copy; <span id="current-year">2026</span> thinking.tools s.r.o.</p>
+          <ul class="flex flex-wrap gap-x-6 gap-y-2">
+            <li>
+              <a
+                href="https://unimo.app/policies/index.html#privacy-policy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="foot-link"
+                >Privacy policy</a
               >
-                <p class="flex items-center">
-                  <span class="copyleft inline-block mr-1">&copy;</span>
-                  <span id="current-year"></span>
-                  <span class="ml-1">thinking.tools s.r.o.</span>
-                </p>
-                <div class="flex flex-wrap justify-center gap-x-4 gap-y-2">
-                  <a
-                    href="https://code.nolog.cz/thinking.tools/policies.web.thinking.tools/src/branch/main/POLICIES.md#privacy-policy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="hover:text-gray-900 hover:underline transition duration-200"
-                    data-t
-                    >Privacy</a
-                  >
-                  <a
-                    href="https://code.nolog.cz/thinking.tools/policies.web.thinking.tools/src/branch/main/POLICIES.md#terms-of-service"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="hover:text-gray-900 hover:underline transition duration-200"
-                    data-t
-                    >Terms</a
-                  >
-                  <a
-                    href="https://code.nolog.cz/thinking.tools/policies.web.thinking.tools/src/branch/main/POLICIES.md#cookie-policy"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="hover:text-gray-900 hover:underline transition duration-200"
-                    data-t
-                    >Cookies</a
-                  >
-                </div>
-              </div>
-            </div>
-          </div>
+            </li>
+            <li>
+              <a
+                href="https://unimo.app/policies/index.html#terms-of-service"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="foot-link"
+                >Terms of service</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://unimo.app/policies/index.html#cookie-policy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="foot-link"
+                >Cookie policy</a
+              >
+            </li>
+          </ul>
         </div>
-      </footer>
-
-      <script type="module">
-        import { gsap } from 'gsap';
-
-        import { ScrollTrigger } from 'gsap/ScrollTrigger';
-        import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
-        import { initStarField } from './src/starfield.js';
-
-        gsap.registerPlugin(ScrollTrigger, ScrollToPlugin);
-
-        const projectElement = document.getElementById('project');
-        const projectGroup = document.getElementById('project-group');
-        const projectCanvas = document.getElementById('project-canvas');
-        const projectContent = projectGroup.querySelector('.block');
-
-        // Timeline for coordinated animations
-        const tl = gsap.timeline({
-          scrollTrigger: {
-            trigger: projectElement,
-            start: 'top 75%',
-            end: 'top 25%',
-            scrub: 1.5,
-            onEnter: () => projectGroup.classList.add(':hover'),
-            onLeaveBack: () => projectGroup.classList.remove(':hover'),
-          },
-        });
-
-        // Set initial states
-        gsap.set(projectGroup, {
-          scale: 1.1,
-          opacity: 0.9,
-          y: 20,
-          rotationX: 15,
-          transformPerspective: 1000,
-          filter: 'blur(2px)',
-        });
-
-        // Coordinated animation sequence
-        tl.to(projectGroup, {
-          scale: 1,
-          opacity: 1,
-          y: 0,
-          rotationX: 0,
-          filter: 'blur(0px)',
-          ease: 'power3.out',
-        }).to(
-          projectCanvas,
-          {
-            opacity: 1,
-            ease: 'power2.inOut',
-          },
-          '<0.2',
-        );
-
-        // Subtle parallax on content
-        gsap.to(projectContent, {
-          scrollTrigger: {
-            trigger: projectElement,
-            start: 'top 60%',
-            end: 'bottom 30%',
-            scrub: 2,
-          },
-          y: -20,
-          ease: 'none',
-        });
-
-        // Auto-update copyright year
-        document.getElementById('current-year').textContent = new Date().getFullYear();
-
-        initStarField('project-canvas', '#cfaeef');
-      </script>
-    </div>
+      </div>
+    </footer>
   </body>
 </html>
